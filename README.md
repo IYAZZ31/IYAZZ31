@@ -6,11 +6,15 @@
 
 ## CineFlow
 
+<img src="cineflow-icon.png" alt="CineFlow official app icon" width="136" align="right">
+
 **Private beta · macOS-first**
 
 I started CineFlow out of my own experience working on films. I wanted software that felt natural to people on a film set and gave them more time to focus on the actual production.
 
 CineFlow is a private film production application with native proxy generation for editorial workflows. Product details, source and future development remain private until the appropriate release.
+
+<br clear="all">
 
 ---
 
@@ -25,6 +29,16 @@ The project became a B2B financial-control prototype. I built the product around
 ![Transparency Chain Global Market development interface](global-market-preview.jpg)
 
 <sub>Archived screenshot from the development prototype; not current market data.</sub>
+
+### Official website
+
+[Visit Transparency Chain ↗](https://trytransparencychain.netlify.app)
+
+I also built a separate public-facing website to explain the product, demonstrate the expense workflow with fictional records, and introduce the project to prospective teams and investors.
+
+[![Transparency Chain official website, original development screenshot](tc-website.png)](https://trytransparencychain.netlify.app)
+
+<sub>Original website screenshot from development.</sub>
 
 ### What I built
 
