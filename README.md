@@ -16,7 +16,7 @@ CineFlow is a private film production application with native proxy generation f
 
 <br clear="all">
 
-<p align="center"><img src="pix-welcome.gif" width="126" alt="Pix, the CineFlow mascot waving"><br><sub>Meet Pix, CineFlow’s mascot.</sub></p>
+<p align="center"><img src="pix.png" width="126" alt="Pix, the CineFlow mascot"><br><sub>Meet Pix, CineFlow’s mascot.</sub></p>
 
 ---
 
