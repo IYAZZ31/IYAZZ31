@@ -6,11 +6,12 @@
 
 ## Selected products
 
-| **CineFlow** · Film production | **Transparency Chain** · Financial technology |
-| :--- | :--- |
-| ![CineFlow project workspace](editor-1280-820-dark.png) | ![Transparency Chain Global Market interface](global-market-preview.jpg) |
-| **Private beta** · macOS-first | **Development prototype** · Paused |
-| Film production management, native media proxy generation, reports and crew collaboration. | Financial control, expense verification, document OCR, market research and accountability. |
+<table>
+<tr>
+<td width="50%" valign="top"><b>CineFlow</b> · Film production<br><br><img src="editor-1280-820-dark.png" width="400" alt="CineFlow project workspace"><br><br><b>Private beta</b> · macOS-first<br>Film production management, native proxy generation, reports and crew collaboration.</td>
+<td width="50%" valign="top"><b>Transparency Chain</b> · Financial technology<br><br><img src="global-market-preview.jpg" width="400" alt="Transparency Chain Global Market interface"><br><br><b>Development prototype</b> · Paused<br>Financial control, expense verification, document OCR, market research and accountability.</td>
+</tr>
+</table>
 
 <sub>Original product development screenshots. CineFlow uses test project data; the market image is an archived preview, not current market data.</sub>
 
