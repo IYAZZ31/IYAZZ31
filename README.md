@@ -4,24 +4,15 @@
 <p align="center">I'm Iyaz. I work on films and build software for the work that happens behind the scenes.</p>
 <p align="center"><a href="#cineflow">CineFlow</a> &nbsp;·&nbsp; <a href="#transparency-chain">Transparency Chain</a></p>
 
-## Selected products
-
-<table>
-<tr>
-<td width="50%" valign="top"><b>CineFlow</b> · Film production<br><br><img src="editor-1280-820-dark.png" width="400" alt="CineFlow project workspace"><br><br><b>Private beta</b> · macOS-first<br>Film production software with native proxy generation.</td>
-<td width="50%" valign="top"><b>Transparency Chain</b> · Financial technology<br><br><img src="global-market-preview.jpg" width="400" alt="Transparency Chain Global Market interface"><br><br><b>Development prototype</b> · Paused<br>Financial control, expense verification, document OCR, market research and accountability.</td>
-</tr>
-</table>
-
-<sub>Original development screenshots. CineFlow uses test project data; the market image is an archived preview, not current market data.</sub>
-
 ## CineFlow
 
-**A better way to work behind the camera.**
+**Private beta · macOS-first**
 
 I started CineFlow out of my own experience working on films. I wanted software that felt natural to people on a film set and gave them more time to focus on the actual production.
 
-CineFlow is a macOS-first film production application, now in private beta. It includes native proxy generation for editorial workflows. The product source, technical implementation and development plans are private.
+CineFlow is a private film production application with native proxy generation for editorial workflows. Product details, source and future development remain private until the appropriate release.
+
+---
 
 ## Transparency Chain
 
@@ -32,6 +23,8 @@ I started Transparency Chain because financial statements can tell you how much 
 The project became a B2B financial-control prototype. I built the product around owners, employees, accountants and reviewers, with different views of the same records.
 
 ![Transparency Chain Global Market development interface](global-market-preview.jpg)
+
+<sub>Archived screenshot from the development prototype; not current market data.</sub>
 
 ### What I built
 
