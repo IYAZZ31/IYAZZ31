@@ -1,72 +1,52 @@
-<div align="center">
+![IYAZZ — independent product builder. CineFlow and Transparency Chain.](portfolio.svg)
 
-# IYAZZ
+<p align="center">
+  <a href="#cineflow">CineFlow</a> &nbsp;·&nbsp; <a href="#transparency-chain">Transparency Chain</a> &nbsp;·&nbsp; <a href="#rush">Rush</a>
+</p>
 
-**Filmmaking technology · Product development · Software engineering**
+## Selected products
 
-I build tools for people who make things, combining a filmmaker's eye with an engineering mindset.
-
-`Rust` · `TypeScript` · `React` · `Next.js` · `Swift` · `PostgreSQL`
-
-</div>
-
----
-
-## Selected work
-
-### 01 / CineFlow
-**Active · Private beta · macOS-first**
-
-A filmmaking production workspace built around the people who manage footage on set: DITs, camera assistants, sound teams and editors.
-
-![CineFlow Native Proxy interface with per-clip queue and codec selection](inspect-proxypixstill-1024-680-light.png)
-
-*Development UI screenshot using test data.*
-
-- Camera and sound reports, media sorting, and structured handoff to post-production.
-- Local native proxy generation with a Rust media engine and Apple's native media frameworks.
-- Resource-aware scheduling, source preservation, and output verification before publication.
-- Professional desktop interface, mobile companion, and crew portfolios.
-
-**Engineering highlights from development QA**
-
-| Measurement | Result |
+| **CineFlow** · Film production | **Transparency Chain** · Financial technology |
 | :--- | :--- |
-| Peak memory in one Sony Log test | **3.37 GB → 201 MB** (about 94% reduction) |
-| Sony ZV-E1 4K fractional-rate proxy verification | **6 verified ProRes outputs** |
-| DaVinci Resolve handoff | Successful relink tests on supported fixtures |
+| ![CineFlow project workspace](editor-1280-820-dark.png) | ![Transparency Chain Global Market interface](global-market-preview.jpg) |
+| **Private beta** · macOS-first | **Development prototype** · Paused |
+| Film production management, native media proxy generation, reports and crew collaboration. | Financial control, expense verification, document OCR, market research and accountability. |
 
-*Measured on specific M1 Pro development tests; not universal performance claims or production certification. Windows GPU validation remains in development.*
+<sub>Original product development screenshots. CineFlow uses test project data; the market image is an archived preview, not current market data.</sub>
 
-<details>
-<summary><b>Product design / Pix interface preview</b></summary>
-<br>
+## CineFlow
 
-![Pix proxy workflow preview](demo-encode.png)
+**Founder & product developer** · Building tools for DITs, camera assistants, sound teams and editors.
 
-*Local design preview, not a media benchmark.*
+![Native proxy queue, codec selection and Pix in the actual CineFlow UI](proxyactive-1180-800-dark.png)
 
-</details>
+A macOS-first workflow that connects camera and sound reports to media sorting, verified proxy generation and editing handoff. Designed around data safety, local processing and a clean professional interface.
 
-### 02 / Rush
-**Active · Private R&D**
+| **−94%** | **6** | **Resolve** |
+| :---: | :---: | :---: |
+| Peak memory reduction in one Sony Log test | Verified ProRes outputs from a Sony ZV-E1 test | Successful proxy relink testing |
 
-The native media engine behind CineFlow. Its design prioritizes frame-accurate timing, audio integrity, controlled memory usage, safe publication and explicit compatibility boundaries. The engine is proprietary; its source is not shared publicly.
+<sub>Measured on specific M1 Pro development fixtures; outcomes vary by source and machine. Not a universal benchmark or a production certification.</sub>
 
-### 03 / Transparency Chain
-**Paused · Financial transparency product prototype**
+## Transparency Chain
 
-Previously explored a fintech platform for expense verification and financial accountability. Built a web prototype, developed the Transparency Score methodology and product concept, and reached the investor-pitching stage.
+**Founder & product developer** · A financial control and accountability platform.
 
-I paused the project to focus on filmmaking technology, where I have stronger domain knowledge. I would consider revisiting it with a financial-domain co-founder.
+- Developed a Next.js frontend, NestJS backend, PostgreSQL data model and Flutter mobile companion.
+- Designed Financial Control workflows for expense claims, evidence review, document OCR, policy findings, and approval history.
+- Developed the Transparency Score methodology and a Global Market research interface.
+- Prepared product and investor materials, and took the project to the investor-pitching stage.
+
+**Current direction:** paused while I focus on CineFlow; open to revisiting with a partner who has deep finance expertise. It remains a development prototype, not a licensed financial service or a claim of funding.
+
+## Rush
+
+**Private native media engineering** · Rust + Apple media frameworks
+
+The engine behind CineFlow, built around frame-accurate timing, source preservation, memory-aware scheduling and verified proxy output. The code remains proprietary.
 
 ---
 
-## What I care about
+<p align="center"><b>Stack</b> &nbsp; Rust · TypeScript · React · Next.js · NestJS · PostgreSQL · Swift · Flutter</p>
 
-- Building software around real workflows, not just features.
-- Proving reliability with tests and measurable results.
-- Thoughtful interfaces that are fast, calm, and accessible.
-- Making technology useful to creative professionals.
-
-<sub>Selected work and milestones · Indonesia · Always building, always learning.</sub>
+<p align="center"><sub>Designed and built in Indonesia · Focused on creative technology and reliable products.</sub></p>
