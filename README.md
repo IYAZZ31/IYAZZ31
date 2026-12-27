@@ -1,14 +1,14 @@
 ![IYAZZ — independent product builder. CineFlow and Transparency Chain.](portfolio.svg)
 
 <h3 align="center">From the camera card to the cutting room.</h3>
-<p align="center">I’m Iyaz. I work on films and build software for the work that happens behind the scenes.</p>
+<p align="center">I'm Iyaz. I work on films and build software for the work that happens behind the scenes.</p>
 <p align="center"><a href="#cineflow">CineFlow</a> &nbsp;·&nbsp; <a href="#transparency-chain">Transparency Chain</a></p>
 
 ## Selected products
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>CineFlow</b> · Film production<br><br><img src="editor-1280-820-dark.png" width="400" alt="CineFlow project workspace"><br><br><b>Private beta</b> · macOS-first<br>Production reports, media management, proxy generation and crew collaboration.</td>
+<td width="50%" valign="top"><b>CineFlow</b> · Film production<br><br><img src="editor-1280-820-dark.png" width="400" alt="CineFlow project workspace"><br><br><b>Private beta</b> · macOS-first<br>Film production software with native proxy generation.</td>
 <td width="50%" valign="top"><b>Transparency Chain</b> · Financial technology<br><br><img src="global-market-preview.jpg" width="400" alt="Transparency Chain Global Market interface"><br><br><b>Development prototype</b> · Paused<br>Financial control, expense verification, document OCR, market research and accountability.</td>
 </tr>
 </table>
@@ -17,32 +17,11 @@
 
 ## CineFlow
 
-**A workspace for film crews, from shoot to edit.**
+**A better way to work behind the camera.**
 
-CineFlow started with a problem I encountered in camera-assistant work: a single shooting day can produce hundreds of clips, but the scene, shot, take and status live in a separate report. The editor needs to know which footage is worth cutting, and the DIT needs to deliver the right files without accidentally touching the originals.
+I started CineFlow out of my own experience working on films. I wanted software that felt natural to people on a film set and gave them more time to focus on the actual production.
 
-I started with a camera report. The project grew into a production workflow that connects those reports to the media itself, so the information recorded on set doesn't have to be re-entered during post-production.
-
-![CineFlow native proxy workflow with actual app interface](proxyactive-1180-800-dark.png)
-
-### What CineFlow does
-
-| Feature | Practical use |
-| :--- | :--- |
-| Camera & sound reports | Log scenes, shots, takes, camera settings, sound information and notes. |
-| Media organization | Match media to reports, review selected takes, organize footage into GOOD, BAD and ALT folders. |
-| Proxy generation | Create editing-friendly copies while keeping source media untouched. |
-| Import & export | Work with spreadsheets, CSV and PDF reports; assisted document scanning where supported. |
-| Production & crew | Manage shooting days, project membership and crew portfolios. |
-| Desktop & mobile | A macOS-first desktop experience with companion apps for field use. |
-
-### Progress so far
-
-| **−94%** | **6** | **Resolve** |
-| :---: | :---: | :---: |
-| Peak memory reduction in one Sony Log development test | Verified ProRes outputs from a Sony ZV-E1 test | Successful proxy relink testing |
-
-These are results from specific M1 Pro development fixtures, not a general performance claim. The native media engine and product source remain private. CineFlow is in private beta, and additional camera and hardware validation continues.
+CineFlow is a macOS-first film production application, now in private beta. It includes native proxy generation for editorial workflows. The product source, technical implementation and development plans are private.
 
 ## Transparency Chain
 
