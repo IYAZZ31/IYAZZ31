@@ -19,6 +19,10 @@ I build tools for people who make things, combining a filmmaker's eye with an en
 
 A filmmaking production workspace built around the people who manage footage on set: DITs, camera assistants, sound teams and editors.
 
+![CineFlow Native Proxy interface with per-clip queue and codec selection](inspect-proxypixstill-1024-680-light.png)
+
+*Development UI screenshot using test data.*
+
 - Camera and sound reports, media sorting, and structured handoff to post-production.
 - Local native proxy generation with a Rust media engine and Apple's native media frameworks.
 - Resource-aware scheduling, source preservation, and output verification before publication.
@@ -33,6 +37,16 @@ A filmmaking production workspace built around the people who manage footage on 
 | DaVinci Resolve handoff | Successful relink tests on supported fixtures |
 
 *Measured on specific M1 Pro development tests; not universal performance claims or production certification. Windows GPU validation remains in development.*
+
+<details>
+<summary><b>Product design / Pix interface preview</b></summary>
+<br>
+
+![Pix proxy workflow preview](demo-encode.png)
+
+*Local design preview, not a media benchmark.*
+
+</details>
 
 ### 02 / Rush
 **Active · Private R&D**
