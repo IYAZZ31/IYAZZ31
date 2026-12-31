@@ -8,32 +8,44 @@
 
 <img src="cineflow-icon.png" alt="CineFlow official app icon" width="136" align="right">
 
-**Private beta · macOS, Windows & Android**
+**From the film set to the cutting room.**
 
-I started CineFlow out of my own experience working on films. I wanted software that felt natural to people on a film set and gave them more time to focus on the actual production.
+**Private beta · macOS-first · Windows · Android**
 
-CineFlow brings the work between shooting and editing into one place: camera and sound reports, footage organization, proxy creation, and crew collaboration. It's built for film crews, DITs, camera assistants, sound teams, and editors.
+I started CineFlow out of my own experience working on films. I wanted software that felt natural on a film set and helped crews spend less time organizing reports and media.
 
-### What CineFlow helps with
+The result is an application for DITs, camera assistants, sound teams, and editors: production reports, media organization, and proxy preparation in one workflow.
 
-| Workflow | What it does |
-| :--- | :--- |
-| Camera & sound reports | Record takes and production details, then export organized reports. |
-| Media organization | Match footage to shooting reports and sort selected takes. |
-| Proxy creation | Prepare lighter editing media while keeping original footage separate. |
-| Projects & crew | Organize shooting days, reports, and collaborative work. |
+<br clear="all">
 
 ### Official website
 
-**[cineflow-id.netlify.app ↗](https://cineflow-id.netlify.app/)**
+[**Visit CineFlow ↗**](https://cineflow-id.netlify.app/)
 
-The website introduces the app, its workflows and Pix, and provides a place to apply for beta access, read release notes, and connect with the CineFlow community.
+The public website introduces CineFlow, demonstrates its film-production workflow, and lets filmmakers apply for the private beta. It also brings together release notes, Pix, and the CineFlow community.
 
-[Apply for the private beta](https://cineflow-id.netlify.app/beta/) · [Release notes](https://cineflow-id.netlify.app/rilis/) · [Community](https://cineflow-id.netlify.app/komunitas/) · [Support CineFlow](https://cineflow-id.netlify.app/donasi/)
+[![CineFlow official website](cineflow-website.jpg)](https://cineflow-id.netlify.app/)
 
-CineFlow is growing through feedback from early testers. Beta access is reviewed individually; the source code and unreleased technical work remain private.
+<sub>Live CineFlow website, captured during the 0.2.4 private beta.</sub>
 
-<br clear="all">
+### Inside CineFlow
+
+![CineFlow camera report with sample production data](cineflow-camera-report.webp)
+
+<sub>Camera report interface shown with demo production data.</sub>
+
+| Workflow | Purpose |
+| :--- | :--- |
+| Camera & sound reports | Record takes, organize production details, and export reports. |
+| Media organization | Match footage to shooting reports and sort selected takes. |
+| Proxy preparation | Create lighter editing media while preserving the original footage. |
+| Projects & crew | Manage shooting days, reports, and collaborative work. |
+
+### Private beta
+
+[Apply for the beta ↗](https://cineflow-id.netlify.app/beta/) · [Release notes](https://cineflow-id.netlify.app/rilis/) · [Community](https://cineflow-id.netlify.app/komunitas/) · [Support CineFlow](https://cineflow-id.netlify.app/donasi/)
+
+I'm developing CineFlow with feedback from early testers. The source code and unreleased technical work remain private.
 
 <p align="center"><img src="pix.png" width="126" alt="Pix, the CineFlow mascot"><br><sub>Meet Pix, CineFlow’s mascot.</sub></p>
 
