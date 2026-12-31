@@ -8,11 +8,30 @@
 
 <img src="cineflow-icon.png" alt="CineFlow official app icon" width="136" align="right">
 
-**Private beta · macOS-first**
+**Private beta · macOS, Windows & Android**
 
 I started CineFlow out of my own experience working on films. I wanted software that felt natural to people on a film set and gave them more time to focus on the actual production.
 
-CineFlow is a private film production application with native proxy generation for editorial workflows. Product details, source and future development remain private until the appropriate release.
+CineFlow brings the work between shooting and editing into one place: camera and sound reports, footage organization, proxy creation, and crew collaboration. It's built for film crews, DITs, camera assistants, sound teams, and editors.
+
+### What CineFlow helps with
+
+| Workflow | What it does |
+| :--- | :--- |
+| Camera & sound reports | Record takes and production details, then export organized reports. |
+| Media organization | Match footage to shooting reports and sort selected takes. |
+| Proxy creation | Prepare lighter editing media while keeping original footage separate. |
+| Projects & crew | Organize shooting days, reports, and collaborative work. |
+
+### Official website
+
+**[cineflow-id.netlify.app ↗](https://cineflow-id.netlify.app/)**
+
+The website introduces the app, its workflows and Pix, and provides a place to apply for beta access, read release notes, and connect with the CineFlow community.
+
+[Apply for the private beta](https://cineflow-id.netlify.app/beta/) · [Release notes](https://cineflow-id.netlify.app/rilis/) · [Community](https://cineflow-id.netlify.app/komunitas/) · [Support CineFlow](https://cineflow-id.netlify.app/donasi/)
+
+CineFlow is growing through feedback from early testers. Beta access is reviewed individually; the source code and unreleased technical work remain private.
 
 <br clear="all">
 
